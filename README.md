@@ -1,4 +1,4 @@
-# Bulls and Cows
+# (Simplified) Bulls and Cows
 
 A Python number guessing game inspired by the classic Bulls and Cows game. This version focuses on identifying digits in their correct positions while serving as a fun programming exercise.
 
